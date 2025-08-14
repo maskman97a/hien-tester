@@ -15,16 +15,17 @@ public class Main {
 
         long a1 = 5;
         long a2 = 10;
-//        int a3 = a1+a2;
+        int a3 = (int)(a1+a2);
 
         double e = 1.2d;
+//        float abc = e;
         float f = 1.2f;
         boolean bool = true;//false
         char ch = 'a';
 
 
 
-        //Toan tu
+        //Toan tu tinh toan
         //+, -, *, /, %
         int c = a + b;
         System.out.println(c);
@@ -33,6 +34,9 @@ public class Main {
         //== != >= <= > < => true/false
         System.out.println(a != b);
 
+        //Toan tu ket hop
+        // && , ||, !
+
         //Integer, Long, Short, Boolean,  Byte, String, Float, Double, BigDecimal
         //Có thể null
         //Integer b = 2;
@@ -40,8 +44,17 @@ public class Main {
         //2 - Giá trị
         String st = new String("abc");
         String st2 = "abc";
-        System.out.println(st == st2);
-        System.out.println(st.equals(st2));
+        System.out.println(st == st2); //=> false
+        System.out.println(st.equals(st2)); //=> true
+        // false && true => false
+        // true && true => true
+        // false && false => false
+
+        // false || false => false
+        // true || false => true
+        // true || true => true
+        System.out.println(st == st2 && st.equals(st2));
+
 
 
         hamMoi();
